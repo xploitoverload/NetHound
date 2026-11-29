@@ -1,0 +1,3 @@
+root.mg
+server.mg
+unfpa-evoucher.mg

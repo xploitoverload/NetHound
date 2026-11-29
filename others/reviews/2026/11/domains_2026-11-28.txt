@@ -1,0 +1,2 @@
+nagygroup.reviews
+verified.reviews

@@ -1,0 +1,3 @@
+cobre.supply
+default.supply
+hierro.supply

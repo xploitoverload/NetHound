@@ -1,0 +1,3 @@
+bastide.style
+casale.style
+series.style

@@ -1,0 +1,9 @@
+airbuild.global
+amba.global
+bucky.global
+caraxes.global
+gcda.global
+gianniris.global
+hikirin.global
+osoi.global
+simplexity.global
