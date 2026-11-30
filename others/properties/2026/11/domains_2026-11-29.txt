@@ -1,0 +1,3 @@
+desmondchan.properties
+distresssale.properties
+groupbooking.properties

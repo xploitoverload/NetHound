@@ -1,0 +1,6 @@
+irc.observer
+labyrinth.observer
+rasad.observer
+sankofa.observer
+telemetry.observer
+tunnel.observer

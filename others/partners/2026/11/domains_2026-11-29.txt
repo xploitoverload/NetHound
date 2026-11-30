@@ -1,0 +1,5 @@
+aslan.partners
+brown.partners
+dive.partners
+maxbet.partners
+zarub.partners

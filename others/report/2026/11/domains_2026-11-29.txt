@@ -1,0 +1,3 @@
+diagreports.report
+kendall.report
+talaia.report

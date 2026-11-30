@@ -1,0 +1,9 @@
+bazaar.cafe
+complete.cafe
+exe.cafe
+oclok.cafe
+ono.cafe
+semantics.cafe
+staticunderground.cafe
+sweetbite.cafe
+vouz.cafe

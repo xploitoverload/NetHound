@@ -1,0 +1,3 @@
+ciencia.day
+clam.day
+fluo.day

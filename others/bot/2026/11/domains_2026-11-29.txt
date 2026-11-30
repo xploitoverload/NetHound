@@ -1,0 +1,11 @@
+agentfinancial.bot
+aidc.bot
+gotit.bot
+gsgw.bot
+kwave.bot
+markov.bot
+omniscience.bot
+purr.bot
+schmuck.bot
+swapper.bot
+w42.bot

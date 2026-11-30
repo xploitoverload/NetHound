@@ -1,0 +1,8 @@
+aelipia.energy
+biz.energy
+destiny.energy
+freevolt.energy
+sirius.energy
+spur.energy
+weapons.energy
+yeb.energy

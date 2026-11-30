@@ -1,0 +1,3 @@
+jpeg.exchange
+postbox.exchange
+srvr.exchange
