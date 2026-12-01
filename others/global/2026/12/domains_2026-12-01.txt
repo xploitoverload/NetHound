@@ -1,0 +1,3 @@
+curata.global
+flop.global
+vault.global

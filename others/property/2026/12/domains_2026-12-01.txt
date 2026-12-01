@@ -1,0 +1,2 @@
+almana.property
+creo.property

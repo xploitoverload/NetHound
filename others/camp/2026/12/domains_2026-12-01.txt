@@ -1,0 +1,4 @@
+crete.camp
+mejacs.camp
+slotuin.camp
+sticker.camp

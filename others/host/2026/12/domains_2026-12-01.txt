@@ -1,0 +1,5 @@
+appia.host
+morg.host
+rendezvous.host
+terse.host
+tule.host

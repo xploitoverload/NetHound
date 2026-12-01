@@ -1,0 +1,6 @@
+africa.market
+govdata.market
+govintel.market
+mezzanine.market
+vegancheese.market
+veganmilk.market

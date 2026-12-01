@@ -1,0 +1,12 @@
+chimera.bot
+effi.bot
+evers.bot
+iwell.bot
+leia.bot
+majlis.bot
+menli.bot
+noesis.bot
+raideon.bot
+tailormade.bot
+tylebongda.bot
+verz.bot

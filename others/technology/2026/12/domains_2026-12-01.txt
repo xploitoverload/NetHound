@@ -1,0 +1,6 @@
+bcg.technology
+household.technology
+howto.technology
+iloveu.technology
+redpanda.technology
+wealth2wealth.technology

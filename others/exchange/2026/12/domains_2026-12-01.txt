@@ -1,0 +1,6 @@
+appextended.exchange
+humanless.exchange
+juratech.exchange
+moorledger.exchange
+snooze.exchange
+sredex.exchange
