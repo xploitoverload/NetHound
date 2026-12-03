@@ -1,0 +1,2 @@
+snipe.boo
+supraslot.boo

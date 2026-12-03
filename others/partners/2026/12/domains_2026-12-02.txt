@@ -1,0 +1,3 @@
+changarro.partners
+longhaul.partners
+meridiano.partners

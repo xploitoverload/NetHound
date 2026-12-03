@@ -1,0 +1,6 @@
+clover.rip
+fail.rip
+lacalaca.rip
+mandylo.rip
+merriphel.rip
+presidio.rip

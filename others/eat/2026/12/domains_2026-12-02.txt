@@ -1,0 +1,5 @@
+baza.eat
+gula.eat
+okra.eat
+yomi.eat
+yumo.eat

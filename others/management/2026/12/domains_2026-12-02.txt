@@ -1,0 +1,2 @@
+hiringteam.management
+jovian-knowledge.management

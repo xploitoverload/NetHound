@@ -1,0 +1,6 @@
+kands.events
+mamagei.events
+prometheuslive.events
+slotuin.events
+sunlight.events
+veraevents.events

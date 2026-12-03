@@ -1,0 +1,4 @@
+graubuenden.channel
+mangotivi.channel
+pfalz.channel
+schwarzwald.channel

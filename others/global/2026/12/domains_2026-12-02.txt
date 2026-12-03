@@ -1,0 +1,9 @@
+aqt.global
+cryptorate.global
+exkludom.global
+flux.global
+malt.global
+raketaship.global
+wazir.global
+worksforme.global
+yamalelegal.global

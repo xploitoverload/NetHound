@@ -1,0 +1,4 @@
+mykindof.place
+rapidlearning.place
+sandtable.place
+startup.place

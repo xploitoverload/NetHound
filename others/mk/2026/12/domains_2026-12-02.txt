@@ -1,0 +1,2 @@
+kineticsfitness.mk
+vnimanie.mk
