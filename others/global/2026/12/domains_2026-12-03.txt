@@ -1,0 +1,9 @@
+aasure.global
+capital-holdings.global
+crypto-rate.global
+flac.global
+gscoffee.global
+hpsworldwide.global
+mansagroup.global
+pelagos.global
+support-bafin.global

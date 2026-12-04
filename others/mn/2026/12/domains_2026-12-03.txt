@@ -1,0 +1,7 @@
+elan.mn
+grp.mn
+iexchange.mn
+japancargo.mn
+moua.mn
+treatment.mn
+umch.mn

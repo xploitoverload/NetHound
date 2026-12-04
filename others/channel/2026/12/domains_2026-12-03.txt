@@ -1,0 +1,2 @@
+firetv.channel
+lumka.channel

@@ -1,0 +1,3 @@
+deft.med
+deftpay.med
+yag.med

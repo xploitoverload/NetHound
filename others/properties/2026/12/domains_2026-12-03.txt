@@ -1,0 +1,4 @@
+cerrocolorado.properties
+finisterra.properties
+lasventanas.properties
+ranchoparaiso.properties

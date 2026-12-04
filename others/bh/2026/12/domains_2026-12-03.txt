@@ -1,0 +1,2 @@
+aiway.bh
+kamc.bh

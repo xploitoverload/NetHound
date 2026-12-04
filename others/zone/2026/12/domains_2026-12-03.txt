@@ -1,0 +1,3 @@
+localdatetime.zone
+miningpool.zone
+paige.zone

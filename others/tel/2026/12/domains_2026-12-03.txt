@@ -1,0 +1,3 @@
+quran.tel
+redmdm.tel
+silin.tel

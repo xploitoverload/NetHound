@@ -1,0 +1,3 @@
+agor.events
+housederouge.events
+lbwg.events

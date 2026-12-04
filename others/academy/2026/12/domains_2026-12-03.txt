@@ -1,0 +1,5 @@
+bool.academy
+ferman.academy
+itaschool.academy
+mivoku.academy
+tretyakoff.academy
