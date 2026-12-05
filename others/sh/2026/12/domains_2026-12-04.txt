@@ -1,0 +1,7 @@
+broq.sh
+daph.sh
+drivex.sh
+linro.sh
+manija.sh
+receipty.sh
+syre.sh

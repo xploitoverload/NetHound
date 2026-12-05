@@ -1,0 +1,13 @@
+aid.bot
+aipentesting.bot
+cinepulse.bot
+dearro.bot
+discordmoderation.bot
+discordpolls.bot
+foob.bot
+iseo.bot
+kuttymovies.bot
+norua.bot
+samm.bot
+system24.bot
+tryv.bot

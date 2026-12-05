@@ -1,0 +1,3 @@
+bampee.markets
+outrank.markets
+situational.markets

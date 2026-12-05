@@ -1,0 +1,2 @@
+foundersindia.properties
+gij.properties

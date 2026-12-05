@@ -1,0 +1,5 @@
+bestrevops.tools
+forgelab.tools
+metaldetector.tools
+novacore.tools
+pow.tools

@@ -1,0 +1,2 @@
+cashout.partners
+fantasy-ai.partners

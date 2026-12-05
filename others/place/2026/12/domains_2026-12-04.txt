@@ -1,0 +1,3 @@
+almaty.place
+tribecommunityhubs.place
+tribehub.place

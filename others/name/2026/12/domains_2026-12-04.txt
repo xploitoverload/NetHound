@@ -1,0 +1,3 @@
+anthro.name
+bluebird.name
+kobu3mi.name

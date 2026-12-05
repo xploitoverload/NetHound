@@ -1,0 +1,4 @@
+bank665.watch
+bankrun.watch
+milk.watch
+valoris.watch

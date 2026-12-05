@@ -1,0 +1,5 @@
+gasthof.channel
+iqbet.channel
+rune.channel
+thueringen.channel
+vnd789.channel
