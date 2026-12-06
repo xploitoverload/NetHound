@@ -1,0 +1,3 @@
+cards.giving
+loveall.giving
+snap.giving

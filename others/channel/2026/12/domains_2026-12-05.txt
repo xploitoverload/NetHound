@@ -1,0 +1,14 @@
+berchtesgaden.channel
+campingplatz.channel
+garmisch.channel
+mecklenburgische-seenplatte.channel
+mueritz.channel
+oblepix.channel
+odenwald.channel
+ostfriesland.channel
+schwaebische-alb.channel
+shaper.channel
+spessart.channel
+spreewald.channel
+stellplatz.channel
+wohnmobil.channel

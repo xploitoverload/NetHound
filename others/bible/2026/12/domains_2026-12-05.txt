@@ -1,0 +1,2 @@
+churchbasedtranslation.bible
+doc.bible

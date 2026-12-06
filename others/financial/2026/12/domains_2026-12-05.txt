@@ -1,0 +1,5 @@
+cybbit.financial
+koi.financial
+metafire.financial
+polymarket.financial
+solstice.financial
