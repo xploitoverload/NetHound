@@ -1,0 +1,10 @@
+clothing.forsale
+domain.forsale
+painting.forsale
+ranches.forsale
+restaurant.forsale
+restaurants.forsale
+rvs.forsale
+van.forsale
+villas.forsale
+yachts.forsale

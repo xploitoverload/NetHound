@@ -1,0 +1,4 @@
+gear.soccer
+jerseys.soccer
+kids.soccer
+tv.soccer

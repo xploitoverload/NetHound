@@ -1,0 +1,12 @@
+art.reviews
+be.reviews
+entertainment.reviews
+go.reviews
+news.reviews
+ny.reviews
+pro.reviews
+product.reviews
+revuelto365.reviews
+search.reviews
+usa.reviews
+world.reviews

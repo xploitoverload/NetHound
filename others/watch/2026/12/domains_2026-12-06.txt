@@ -1,0 +1,6 @@
+bci.watch
+hws.watch
+kingwin.watch
+sattamatka.watch
+sportzfy.watch
+syrialive.watch

@@ -1,0 +1,3 @@
+divorce.photos
+memorybox.photos
+weddings.photos

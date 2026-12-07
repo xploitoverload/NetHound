@@ -1,0 +1,3 @@
+celmotion.download
+computers.download
+dicesphinx.download

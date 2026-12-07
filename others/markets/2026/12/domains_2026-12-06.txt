@@ -1,0 +1,6 @@
+crypto.markets
+hyperloop.markets
+local.markets
+my.markets
+quickq.markets
+salt.markets

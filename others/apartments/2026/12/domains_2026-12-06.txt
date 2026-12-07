@@ -1,0 +1,2 @@
+artmen.apartments
+duplex.apartments

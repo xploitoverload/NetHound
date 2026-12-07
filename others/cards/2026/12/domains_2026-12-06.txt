@@ -1,0 +1,7 @@
+aresmarket.cards
+go.cards
+king.cards
+pikka.cards
+print.cards
+tour.cards
+valentines.cards

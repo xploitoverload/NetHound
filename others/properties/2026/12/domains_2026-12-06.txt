@@ -1,0 +1,4 @@
+ai.properties
+divorce.properties
+quickq.properties
+real.properties

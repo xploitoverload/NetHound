@@ -1,0 +1,5 @@
+cycle.fitness
+ecom.fitness
+healthy.fitness
+ovra.fitness
+quickq.fitness

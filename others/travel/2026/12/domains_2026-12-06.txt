@@ -1,0 +1,17 @@
+agencies.travel
+airline.travel
+airlines.travel
+blockchain.travel
+camps.travel
+conventions.travel
+d.travel
+e.travel
+f.travel
+info.travel
+koora.travel
+lodges.travel
+pop.travel
+pro.travel
+rail.travel
+wayira.travel
+website.travel

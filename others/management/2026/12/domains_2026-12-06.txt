@@ -1,0 +1,2 @@
+io.management
+leadforge.management

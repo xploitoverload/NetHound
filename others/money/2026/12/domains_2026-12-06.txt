@@ -1,0 +1,7 @@
+0.money
+f.money
+n.money
+network.money
+shannon.money
+tabbit.money
+y.money

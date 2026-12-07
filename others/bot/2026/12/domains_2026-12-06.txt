@@ -1,0 +1,12 @@
+0perator.bot
+3dcopy.bot
+akaun.bot
+duplex.bot
+glad.bot
+globalai.bot
+matthias.bot
+mydash.bot
+no-reply.bot
+qant.bot
+twat.bot
+wework.bot

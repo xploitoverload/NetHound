@@ -1,0 +1,5 @@
+fx.exchange
+hectare.exchange
+localcustody.exchange
+mobile.exchange
+securities.exchange

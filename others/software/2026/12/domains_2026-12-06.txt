@@ -1,0 +1,5 @@
+arla.software
+global.software
+network.software
+nexusai.software
+redesign.software
