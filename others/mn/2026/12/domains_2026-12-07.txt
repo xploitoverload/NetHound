@@ -1,0 +1,4 @@
+docms.mn
+risun.mn
+shorts.mn
+ublock.mn

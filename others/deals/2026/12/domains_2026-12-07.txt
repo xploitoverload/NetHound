@@ -1,0 +1,4 @@
+batchcompare.deals
+dravcinastrahy.deals
+masovekrmivo.deals
+tsipgaming.deals

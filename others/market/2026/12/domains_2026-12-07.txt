@@ -1,0 +1,5 @@
+meteo.market
+rigodon.market
+us24.market
+vb88.market
+wetrading.market

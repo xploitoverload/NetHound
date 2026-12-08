@@ -1,0 +1,3 @@
+birth.photo
+locker.photo
+shinzo.photo

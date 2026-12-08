@@ -1,0 +1,9 @@
+amoris.health
+atlantida.health
+depuroi.health
+fulltank.health
+hicn.health
+lifewatch.health
+linkr.health
+luckyspin.health
+thatsmy.health

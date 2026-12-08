@@ -1,0 +1,2 @@
+smartmoney.vet
+universo.vet

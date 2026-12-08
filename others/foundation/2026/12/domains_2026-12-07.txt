@@ -1,0 +1,5 @@
+oxford.foundation
+patronage.foundation
+slater.foundation
+unitedcities.foundation
+wasser.foundation

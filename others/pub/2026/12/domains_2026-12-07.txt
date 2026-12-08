@@ -1,0 +1,3 @@
+kilka.pub
+mue.pub
+ovra.pub

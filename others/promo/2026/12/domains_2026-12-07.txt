@@ -1,0 +1,2 @@
+gofile.promo
+promoitems.promo

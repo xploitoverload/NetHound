@@ -1,0 +1,3 @@
+access.paris
+experiences.paris
+guest.paris

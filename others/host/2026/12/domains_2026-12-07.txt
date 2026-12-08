@@ -1,0 +1,5 @@
+atmo.host
+badger.host
+coho.host
+hesgoal.host
+yike.host

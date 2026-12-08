@@ -1,0 +1,3 @@
+cliffy.watch
+e-squawk.watch
+mahjong.watch

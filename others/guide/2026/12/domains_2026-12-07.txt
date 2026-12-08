@@ -1,0 +1,7 @@
+associations.guide
+couch.guide
+eli.guide
+lakecharles.guide
+rex.guide
+softskills.guide
+unhackable.guide
