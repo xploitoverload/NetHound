@@ -1,0 +1,8 @@
+coupons.center
+csmi.center
+mond.center
+pinemeadowstory.center
+rushi.center
+shamsacademycrm.center
+shijie.center
+yam.center

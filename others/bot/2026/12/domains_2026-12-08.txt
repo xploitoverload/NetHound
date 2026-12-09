@@ -1,0 +1,13 @@
+autotelic.bot
+correos.bot
+cryo.bot
+dragoon.bot
+employee.bot
+gsta.bot
+lobo.bot
+platypus.bot
+rotom.bot
+sims.bot
+sudani.bot
+toot.bot
+valiant.bot

@@ -1,0 +1,3 @@
+gopos.mk
+skinadja.mk
+stop79.mk

@@ -1,0 +1,3 @@
+allbrewcoffee.ci
+assistant.ci
+isrc.ci

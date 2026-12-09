@@ -1,0 +1,6 @@
+buildbreak.sh
+expired.sh
+inkless.sh
+minimo.sh
+settler.sh
+volna.sh

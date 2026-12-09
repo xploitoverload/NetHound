@@ -1,0 +1,4 @@
+8bit.money
+mahjong.money
+validators.money
+zedi.money

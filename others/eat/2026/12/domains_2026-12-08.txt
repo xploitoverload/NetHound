@@ -1,0 +1,5 @@
+avocado.eat
+nuts.eat
+strawberries.eat
+travelburger.eat
+whatto.eat
