@@ -1,0 +1,5 @@
+azim.earth
+daylit.earth
+geoquiz.earth
+qdayclock.earth
+vivosasso.earth

@@ -1,0 +1,3 @@
+ekhcsm.et
+hello.et
+kine.et

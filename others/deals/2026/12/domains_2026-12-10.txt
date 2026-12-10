@@ -1,0 +1,3 @@
+cleanleaf.deals
+fiftyoff.deals
+fotspar.deals

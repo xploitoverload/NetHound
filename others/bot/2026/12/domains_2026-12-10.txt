@@ -1,0 +1,4 @@
+elvanse.bot
+haram.bot
+jovi.bot
+menta.bot
