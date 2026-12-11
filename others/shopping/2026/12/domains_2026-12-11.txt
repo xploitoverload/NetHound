@@ -1,0 +1,4 @@
+acquired.shopping
+antom.shopping
+areas.shopping
+metafashion.shopping

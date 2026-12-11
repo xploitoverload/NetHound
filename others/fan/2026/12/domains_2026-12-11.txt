@@ -1,0 +1,8 @@
+account.fan
+discover.fan
+elliott.fan
+geo.fan
+gig.fan
+juju.fan
+media.fan
+umi.fan

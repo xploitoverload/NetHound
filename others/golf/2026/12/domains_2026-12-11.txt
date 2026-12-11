@@ -1,0 +1,3 @@
+analyzer.golf
+finally.golf
+teespot.golf

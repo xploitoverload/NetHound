@@ -1,0 +1,3 @@
+fateof.earth
+nimble-energy.earth
+turtl.earth

@@ -1,0 +1,3 @@
+aeolian.nexus
+goldcore.nexus
+npsn.nexus

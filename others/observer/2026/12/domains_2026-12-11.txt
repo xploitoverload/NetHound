@@ -1,0 +1,2 @@
+cookiessecurity.observer
+fgo.observer
