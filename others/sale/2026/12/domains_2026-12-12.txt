@@ -1,0 +1,5 @@
+adv.sale
+ara.sale
+prentovar.sale
+shoopstore.sale
+spielpfad.sale

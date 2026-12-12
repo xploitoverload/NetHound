@@ -1,0 +1,3 @@
+belza.page
+syncbook.page
+tweakea.page

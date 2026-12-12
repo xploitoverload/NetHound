@@ -1,0 +1,2 @@
+disneylandparis.fast
+goproxy.fast

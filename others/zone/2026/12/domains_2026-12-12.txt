@@ -1,0 +1,6 @@
+bc.zone
+entries.zone
+garuda.zone
+jibet.zone
+jilimacao.zone
+paradisaster.zone

@@ -1,0 +1,3 @@
+icehouse.st
+simpleswap-info.st
+smallgames.st

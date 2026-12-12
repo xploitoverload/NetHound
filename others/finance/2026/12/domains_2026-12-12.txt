@@ -1,0 +1,4 @@
+crypt.finance
+longangleinvestments.finance
+rekey.finance
+wellread.finance

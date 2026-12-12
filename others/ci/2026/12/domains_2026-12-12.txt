@@ -1,0 +1,4 @@
+fimgtec.ci
+mongraya.ci
+sagex.ci
+sikado.ci

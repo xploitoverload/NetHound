@@ -1,0 +1,2 @@
+isora.watch
+lastmovies.watch

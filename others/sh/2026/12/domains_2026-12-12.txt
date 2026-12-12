@@ -1,0 +1,6 @@
+deduck.sh
+lopo.sh
+noether.sh
+regora.sh
+superspace.sh
+tightbeam.sh

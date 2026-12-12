@@ -1,0 +1,6 @@
+cmag.business
+deoxys.business
+globallogistics.business
+membersklub.business
+metasmall.business
+ruhariya.business

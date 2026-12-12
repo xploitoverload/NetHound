@@ -1,0 +1,5 @@
+aoc.is
+cud.is
+spennufall.is
+thewardfrequencycenter.is
+uncanny.is

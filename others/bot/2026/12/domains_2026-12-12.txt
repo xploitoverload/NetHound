@@ -1,0 +1,2 @@
+resmi.bot
+shipd.bot
