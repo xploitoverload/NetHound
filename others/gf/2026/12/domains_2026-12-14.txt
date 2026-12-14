@@ -1,0 +1,3 @@
+hello.gf
+lab.gf
+lokaz.gf

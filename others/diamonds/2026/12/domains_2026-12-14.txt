@@ -1,0 +1,2 @@
+diamondthieves.diamonds
+loa.diamonds

@@ -1,0 +1,3 @@
+lat.finance
+lumo.finance
+veloce.finance

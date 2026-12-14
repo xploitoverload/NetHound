@@ -1,0 +1,2 @@
+bonk.trading
+stryker.trading

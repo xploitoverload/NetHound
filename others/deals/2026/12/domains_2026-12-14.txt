@@ -1,0 +1,3 @@
+blissy.deals
+gs.deals
+wattenmeer.deals

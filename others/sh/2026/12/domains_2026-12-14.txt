@@ -1,0 +1,8 @@
+alphacode.sh
+avl.sh
+bona.sh
+ok3s.sh
+ornn.sh
+qntm.sh
+sauda.sh
+trika.sh

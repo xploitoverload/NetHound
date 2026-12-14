@@ -1,0 +1,3 @@
+rolexexplorer.watch
+slopcore.watch
+wasser.watch

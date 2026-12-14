@@ -1,0 +1,3 @@
+clientside.host
+gameserver24.host
+offshorevps.host

@@ -1,0 +1,2 @@
+bighero.bot
+vi.bot
