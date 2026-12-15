@@ -1,0 +1,4 @@
+achei.doctor
+chatbot.doctor
+gustavoluersen.doctor
+hay.doctor

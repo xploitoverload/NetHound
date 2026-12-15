@@ -1,0 +1,4 @@
+seguros.business
+sgf.business
+strategicopportunities.business
+yotoo.business

@@ -1,0 +1,3 @@
+beom.boo
+braid.boo
+mahjongg.boo

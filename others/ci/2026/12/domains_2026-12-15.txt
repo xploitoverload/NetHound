@@ -1,0 +1,2 @@
+prospection.ci
+trip88.ci

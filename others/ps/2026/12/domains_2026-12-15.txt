@@ -1,0 +1,4 @@
+almanara.ps
+awtari.ps
+helwa.ps
+pfu.ps

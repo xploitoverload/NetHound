@@ -1,0 +1,3 @@
+omnistep.shopping
+pos.shopping
+veloracare.shopping

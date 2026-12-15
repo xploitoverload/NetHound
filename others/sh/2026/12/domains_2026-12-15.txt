@@ -1,0 +1,6 @@
+anclav.sh
+itor.sh
+legalizer.sh
+novella.sh
+pagar.sh
+voidworks.sh
