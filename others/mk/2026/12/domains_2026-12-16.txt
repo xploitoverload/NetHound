@@ -1,0 +1,2 @@
+paljurci.mk
+stanoviportal.mk

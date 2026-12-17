@@ -1,0 +1,2 @@
+flb.fo
+zh.fo

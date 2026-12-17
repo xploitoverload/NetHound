@@ -1,0 +1,5 @@
+apparent.bot
+dataroom.bot
+garcia.bot
+hirsch.bot
+samcha.bot

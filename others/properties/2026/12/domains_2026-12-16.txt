@@ -1,0 +1,2 @@
+evara.properties
+retailhq.properties
