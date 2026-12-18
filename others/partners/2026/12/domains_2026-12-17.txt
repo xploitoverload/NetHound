@@ -1,0 +1,5 @@
+astrum.partners
+corvilla.partners
+crh.partners
+outpace.partners
+salesforce.partners

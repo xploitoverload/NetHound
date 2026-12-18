@@ -1,0 +1,2 @@
+ridesharing.rentals
+urbanpicturehouse.rentals

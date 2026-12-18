@@ -1,0 +1,3 @@
+azurite.software
+mikan.software
+roaming.software

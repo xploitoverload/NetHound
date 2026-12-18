@@ -1,0 +1,3 @@
+fibonacci.cash
+omar.cash
+quickdeals.cash

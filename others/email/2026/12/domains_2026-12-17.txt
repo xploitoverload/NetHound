@@ -1,0 +1,8 @@
+giro.email
+gobl.email
+merje.email
+nantian.email
+nazo.email
+rumails.email
+shih.email
+webhookrelay.email

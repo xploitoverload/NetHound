@@ -1,0 +1,3 @@
+clockin.et
+dlms.com.et
+teklu-farm.com.et

@@ -1,0 +1,8 @@
+abritel.web
+clouding.web
+dormy.web
+fourpoints.web
+gaylordhotels.web
+homeaway.web
+swissgear.web
+upcoop.web

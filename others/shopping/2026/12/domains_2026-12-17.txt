@@ -1,0 +1,3 @@
+gear.shopping
+greentwin.shopping
+merryhaven.shopping

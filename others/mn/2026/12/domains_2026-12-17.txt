@@ -1,0 +1,3 @@
+libra.mn
+mana.mn
+viztoli.mn
