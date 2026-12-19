@@ -1,0 +1,3 @@
+multicanais.band
+my.band
+speculator.band

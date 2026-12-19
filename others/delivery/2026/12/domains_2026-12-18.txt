@@ -1,0 +1,3 @@
+coslegen.delivery
+giacargy.delivery
+ordernow.delivery

@@ -1,0 +1,4 @@
+bits.shopping
+furniture.shopping
+jewelry.shopping
+tv.shopping

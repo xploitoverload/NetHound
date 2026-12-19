@@ -1,0 +1,5 @@
+aperture.partners
+coquina.partners
+panya.partners
+pjl.partners
+rezor.partners

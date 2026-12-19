@@ -1,0 +1,4 @@
+1.lotto
+8.lotto
+i.lotto
+ok.lotto

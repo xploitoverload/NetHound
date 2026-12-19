@@ -1,0 +1,12 @@
+adult.market
+app.market
+automotive.market
+cash.market
+ferris.market
+financial.market
+gold.market
+la.market
+losangeles.market
+phone.market
+rental.market
+ticket.market

@@ -1,0 +1,3 @@
+fairflow.exchange
+shiny.exchange
+sweetoptions.exchange

@@ -1,0 +1,9 @@
+b2a.bot
+insuranceagent.bot
+linkbuilding.bot
+mygoto.bot
+mygrok.bot
+serlok.bot
+spidermonkey.bot
+unio.bot
+zake.bot

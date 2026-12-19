@@ -1,0 +1,3 @@
+labratz.st
+ok68.st
+zdw.st
