@@ -1,0 +1,8 @@
+bl.kg
+bstudio.kg
+butik.kg
+kolibri.kg
+megamarket.kg
+msn.kg
+oppa.kg
+phoenix.kg

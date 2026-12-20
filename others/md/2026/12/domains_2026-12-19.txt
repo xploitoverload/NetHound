@@ -1,0 +1,7 @@
+banchete.md
+bauhaus.md
+cadillac.md
+d8.md
+enjoytravel.md
+fulger.md
+instalare-windows.md

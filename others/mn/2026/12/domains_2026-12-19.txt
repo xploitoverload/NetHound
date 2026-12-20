@@ -1,0 +1,6 @@
+basket.mn
+bioplus.mn
+erdesplazm.mn
+esd.mn
+mgn.mn
+mungunmaral.mn

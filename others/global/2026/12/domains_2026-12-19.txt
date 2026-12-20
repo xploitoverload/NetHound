@@ -1,0 +1,15 @@
+a-trade.global
+cndjpro.global
+diplonomics.global
+handles.global
+harmonyapp.global
+ischool.global
+joya.global
+maurevar.global
+resources.global
+sipa.global
+socolivetv.global
+tazzapp.global
+tessara.global
+tibeco.global
+vegasnews.global

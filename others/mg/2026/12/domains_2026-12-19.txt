@@ -1,0 +1,3 @@
+france-pub.mg
+petites-annonces.mg
+tma.mg

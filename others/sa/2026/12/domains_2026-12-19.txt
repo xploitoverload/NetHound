@@ -1,0 +1,6 @@
+bat.sa
+bna.com.sa
+dl.sa
+ioc.sa
+tools.sa
+yara.sa

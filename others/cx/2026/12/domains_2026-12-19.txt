@@ -1,0 +1,4 @@
+clic.cx
+exodus.cx
+may.cx
+seg.cx
