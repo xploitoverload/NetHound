@@ -1,0 +1,2 @@
+qada.feedback
+telegram.feedback

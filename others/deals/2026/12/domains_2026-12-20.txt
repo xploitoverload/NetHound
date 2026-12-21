@@ -1,0 +1,5 @@
+automotive.deals
+frankenwald.deals
+pfaelzerwald.deals
+rennsteig.deals
+spin.deals

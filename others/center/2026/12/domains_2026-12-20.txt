@@ -1,0 +1,3 @@
+doxa.center
+relimo.center
+smarthome.center
