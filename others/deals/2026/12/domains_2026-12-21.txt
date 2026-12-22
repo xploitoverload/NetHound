@@ -1,0 +1,5 @@
+huetten.deals
+kellerwald.deals
+masaporn.deals
+starnberger-see.deals
+tegernsee.deals

@@ -1,0 +1,6 @@
+bloomalizer.download
+gbwhats.download
+getnetmirror.download
+gurpreet.download
+qr-code.download
+raulmaill.download

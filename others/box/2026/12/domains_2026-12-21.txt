@@ -1,0 +1,8 @@
+artificial.box
+business.box
+diamonds.box
+firstaid.box
+gaming.box
+payroll.box
+pro.box
+rugby.box

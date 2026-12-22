@@ -1,0 +1,4 @@
+bank2.cash
+bgx.cash
+trad.cash
+vyral.cash

@@ -1,0 +1,2 @@
+avisoo.ci
+smartinfoconsulting.ci

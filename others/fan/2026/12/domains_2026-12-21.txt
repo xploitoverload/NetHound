@@ -1,0 +1,3 @@
+cwin05.fan
+given.fan
+videy.fan

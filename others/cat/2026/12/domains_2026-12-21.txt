@@ -1,0 +1,7 @@
+analyse.cat
+bistro.cat
+fermall.cat
+piradvocats.cat
+tor.cat
+xnavarro.cat
+xylah.cat

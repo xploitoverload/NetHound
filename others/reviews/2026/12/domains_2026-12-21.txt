@@ -1,0 +1,2 @@
+beast.reviews
+poshmark.reviews

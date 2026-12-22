@@ -1,0 +1,5 @@
+aiera.bot
+gizmowhatsit.bot
+mindscope.bot
+rocketway.bot
+terong123.bot
