@@ -1,0 +1,3 @@
+apartments.loans
+distressed.loans
+perth.loans

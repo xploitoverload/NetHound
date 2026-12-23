@@ -1,0 +1,8 @@
+augmented.bot
+cognitum.bot
+elangwin.bot
+hyena.bot
+lawfirmmarketing.bot
+playful.bot
+squatch.bot
+sstv.bot

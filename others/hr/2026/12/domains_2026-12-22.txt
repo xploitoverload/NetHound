@@ -1,0 +1,5 @@
+card.hr
+elodi.hr
+isprava.hr
+mateon.hr
+skolala.hr

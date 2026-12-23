@@ -1,0 +1,2 @@
+bodybuild.locker
+symbi.locker

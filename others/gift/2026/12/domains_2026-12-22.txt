@@ -1,0 +1,2 @@
+corememory.gift
+sudoku.gift

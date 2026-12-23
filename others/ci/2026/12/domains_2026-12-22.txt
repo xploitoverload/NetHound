@@ -1,0 +1,2 @@
+app-soft.ci
+mycmu.ci

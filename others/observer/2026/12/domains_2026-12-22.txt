@@ -1,0 +1,3 @@
+cyops.observer
+tyche.observer
+vdefensac.observer

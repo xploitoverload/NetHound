@@ -1,0 +1,9 @@
+1stop.services
+asda101.services
+conferencegpt.services
+device.services
+joburgcity.services
+kadr.services
+kontur.services
+socius.services
+vegasplay.services

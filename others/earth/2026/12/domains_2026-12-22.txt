@@ -1,0 +1,4 @@
+atproto.earth
+energyglobal.earth
+mission1.earth
+patchbay.earth

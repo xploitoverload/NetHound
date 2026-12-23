@@ -1,0 +1,4 @@
+aligning.technology
+commodities.technology
+netmirror.technology
+northshade.technology

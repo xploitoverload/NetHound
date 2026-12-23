@@ -1,0 +1,3 @@
+bibleschema.church
+mycountry.church
+tap-n-go.church
