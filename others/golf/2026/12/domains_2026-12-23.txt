@@ -1,0 +1,2 @@
+major.golf
+snek.golf

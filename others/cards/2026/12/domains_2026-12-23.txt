@@ -1,0 +1,5 @@
+cassino.cards
+eleven.cards
+finally.cards
+portal.cards
+prospect.cards

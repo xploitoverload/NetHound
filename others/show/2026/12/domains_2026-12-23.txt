@@ -1,0 +1,3 @@
+revealed.show
+showverview.show
+zuck.show

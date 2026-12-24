@@ -1,0 +1,4 @@
+dynamic.sy
+medicine.sy
+yearlink.sy
+zin.sy

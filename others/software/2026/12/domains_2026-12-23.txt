@@ -1,0 +1,4 @@
+dataongoing.software
+mostlyok.software
+quran.software
+swarmapp.software

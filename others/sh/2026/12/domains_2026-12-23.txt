@@ -1,0 +1,5 @@
+79v.sh
+hogs.sh
+ipr.sh
+mdna.sh
+sklrm.sh

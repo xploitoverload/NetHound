@@ -1,0 +1,3 @@
+maia.markets
+palmist.markets
+zing.markets

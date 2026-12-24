@@ -1,0 +1,6 @@
+awakenlove.global
+cuboid.global
+jtechab.global
+outsider.global
+telegram.global
+zorro.global
