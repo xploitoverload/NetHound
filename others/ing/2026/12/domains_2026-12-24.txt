@@ -1,0 +1,3 @@
+beeready.ing
+foodlabel.ing
+spinorhino.ing

@@ -1,0 +1,3 @@
+bilama.ci
+internationalgmsi.ci
+shoppingpourtous.ci

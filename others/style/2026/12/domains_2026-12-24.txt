@@ -1,0 +1,3 @@
+24.style
+orbita.style
+pikaq.style

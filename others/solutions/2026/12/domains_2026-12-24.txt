@@ -1,0 +1,8 @@
+amie.solutions
+cardly.solutions
+chatgtp.solutions
+gcgc.solutions
+julmust.solutions
+qaf.solutions
+superiorfield.solutions
+tars.solutions

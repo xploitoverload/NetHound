@@ -1,0 +1,4 @@
+minee.exchange
+mootux.exchange
+soar.exchange
+stdfin.exchange

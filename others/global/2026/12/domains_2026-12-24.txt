@@ -1,0 +1,6 @@
+chatgbt.global
+ekasutra.global
+hiko10.global
+nexxo.global
+produktundmarkt.global
+raylion.global

@@ -1,0 +1,2 @@
+fidan.management
+northernlights.management

@@ -1,0 +1,3 @@
+sheet.show
+thecouncil.show
+xn--4lz.show
