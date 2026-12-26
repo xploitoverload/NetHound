@@ -1,0 +1,5 @@
+idc.church
+myalm.church
+out.church
+umap.church
+vila.church

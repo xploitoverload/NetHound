@@ -1,0 +1,7 @@
+apb.bot
+briefcase.bot
+bub.bot
+compas.bot
+habit.bot
+hometown.bot
+products.bot
