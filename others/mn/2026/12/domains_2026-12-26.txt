@@ -1,0 +1,3 @@
+auscars.mn
+centralcinema.mn
+luxmotors.mn

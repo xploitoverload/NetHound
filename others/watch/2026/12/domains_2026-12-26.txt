@@ -1,0 +1,3 @@
+foresee.watch
+kshan.watch
+thesis.watch

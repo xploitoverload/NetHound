@@ -1,0 +1,5 @@
+climate.diy
+equity.diy
+painter.diy
+trademark.diy
+zlibrary.diy

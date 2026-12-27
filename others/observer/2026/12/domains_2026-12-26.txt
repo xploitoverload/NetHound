@@ -1,0 +1,4 @@
+bingus.observer
+density.observer
+mik0.observer
+spice.observer

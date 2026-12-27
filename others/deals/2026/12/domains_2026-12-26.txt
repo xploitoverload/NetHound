@@ -1,0 +1,2 @@
+litbuy.deals
+yowza.deals

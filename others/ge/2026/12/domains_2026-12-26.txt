@@ -1,0 +1,6 @@
+brief.ge
+coachingacademy.ge
+last30.ge
+parkio.ge
+stampcards.ge
+tovlispapa.ge

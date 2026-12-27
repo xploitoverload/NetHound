@@ -1,0 +1,6 @@
+agenticworkflows.sh
+bronco.sh
+mechanicalwork.sh
+mune.sh
+nots.sh
+qst.sh

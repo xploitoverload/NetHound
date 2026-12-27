@@ -1,0 +1,4 @@
+aiorus.ec
+miktron.ec
+pcon.ec
+shomishop.ec

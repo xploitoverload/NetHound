@@ -1,0 +1,8 @@
+decoya.network
+gridgas.network
+klyr.network
+mintrax.network
+morada.network
+privatestandard.network
+showmethemoney.network
+wisemoney.network
