@@ -1,0 +1,6 @@
+capy.nexus
+edgerunners.nexus
+ianexus.nexus
+kleos.nexus
+paracosm.nexus
+valhallareigns.nexus

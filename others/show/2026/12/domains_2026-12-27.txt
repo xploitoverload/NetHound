@@ -1,0 +1,3 @@
+mgal.show
+moonreel.show
+totem.show

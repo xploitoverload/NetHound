@@ -1,0 +1,9 @@
+acumentis.bot
+botvs.bot
+glaz-bogab.bot
+glazbogb.bot
+harbormaster.bot
+kindwatch.bot
+mailer.bot
+sportsbet.bot
+xbrain.bot

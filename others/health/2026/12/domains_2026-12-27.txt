@@ -1,0 +1,6 @@
+myken.health
+ridgewellmedical.health
+rumirx.health
+sahriday.health
+sorsix.health
+vitaemd.health

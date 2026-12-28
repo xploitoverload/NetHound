@@ -1,0 +1,4 @@
+aopa.mk
+fotoprikazna.mk
+paligasi.mk
+tt-transport.mk

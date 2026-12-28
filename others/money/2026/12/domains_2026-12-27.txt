@@ -1,0 +1,2 @@
+cutoff.money
+justmy.money
