@@ -1,0 +1,7 @@
+askpenny.bot
+dai.bot
+fairbook.bot
+ferraricars.bot
+jaeger.bot
+netto.bot
+thesingularity.bot

@@ -1,0 +1,5 @@
+amega.finance
+ctskyworks.finance
+hizlipay.finance
+poseidondao.finance
+trojan.finance

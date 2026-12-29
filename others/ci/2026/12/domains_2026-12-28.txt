@@ -1,0 +1,2 @@
+deliverypro.ci
+jar.ci

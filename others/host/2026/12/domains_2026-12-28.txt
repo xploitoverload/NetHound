@@ -1,0 +1,8 @@
+cuez.host
+hafez.host
+shadowglen.host
+sonsor.host
+spawner.host
+vps.host
+wager.host
+wagers.host

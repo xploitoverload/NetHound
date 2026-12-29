@@ -1,0 +1,3 @@
+betfair.partners
+cherish.partners
+houro.partners

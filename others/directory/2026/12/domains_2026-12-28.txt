@@ -1,0 +1,6 @@
+blood.directory
+cam.directory
+farmmarkets.directory
+offgrid.directory
+tinyhomes.directory
+winemakers.directory

@@ -1,0 +1,3 @@
+aiready.fast
+blood.fast
+vectra.fast

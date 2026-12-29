@@ -1,0 +1,11 @@
+arch.here
+dockdash.here
+justjay.here
+manta128.here
+myalias.here
+myroots.here
+npus.here
+otc.here
+refkit.here
+tripping.here
+tryp.here

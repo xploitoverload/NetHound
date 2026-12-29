@@ -1,0 +1,2 @@
+healthby.energy
+loot.energy
