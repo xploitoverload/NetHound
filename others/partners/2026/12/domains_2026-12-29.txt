@@ -1,0 +1,4 @@
+greenspin.partners
+interlink.partners
+koipay.partners
+pacificliving.partners

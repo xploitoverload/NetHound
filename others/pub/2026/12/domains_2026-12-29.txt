@@ -1,0 +1,2 @@
+agah.pub
+trade.pub

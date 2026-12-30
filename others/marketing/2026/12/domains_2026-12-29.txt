@@ -1,0 +1,6 @@
+base26.marketing
+catalystai.marketing
+customercare.marketing
+orka.marketing
+schoolof.marketing
+winback.marketing

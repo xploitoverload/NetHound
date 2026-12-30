@@ -1,0 +1,4 @@
+badmade.mn
+mybird.mn
+nayaglobal.mn
+trainer.mn
