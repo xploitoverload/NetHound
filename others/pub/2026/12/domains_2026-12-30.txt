@@ -1,0 +1,2 @@
+magpie.pub
+mb669.pub

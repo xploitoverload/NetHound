@@ -1,0 +1,4 @@
+1099.partners
+eastplayers.partners
+projectbroadcast.partners
+script.partners

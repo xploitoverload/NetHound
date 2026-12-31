@@ -1,0 +1,5 @@
+escapes.golf
+instructors.golf
+sessions.golf
+theturn.golf
+veryslow.golf

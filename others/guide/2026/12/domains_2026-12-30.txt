@@ -1,0 +1,3 @@
+auspex.guide
+symbioscene.guide
+thenapavalley.guide

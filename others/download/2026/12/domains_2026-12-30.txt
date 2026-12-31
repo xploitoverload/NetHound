@@ -1,0 +1,5 @@
+betterdisplay.download
+freightsoftware.download
+kasirna.download
+shippingsoftware.download
+static-sync.download

@@ -1,0 +1,15 @@
+airplanet.global
+anyway.global
+bitora.global
+capdev.global
+constancebrands.global
+crystallyzed.global
+homex.global
+humanrights.global
+iaia.global
+lodeway.global
+ndpf.global
+opensource.global
+strum.global
+transactum.global
+usanews.global

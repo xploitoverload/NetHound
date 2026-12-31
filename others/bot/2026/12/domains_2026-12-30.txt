@@ -1,0 +1,5 @@
+diba.bot
+meeto.bot
+mindvault.bot
+mlue.bot
+vincit.bot

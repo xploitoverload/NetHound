@@ -1,0 +1,6 @@
+dolce.ci
+ecomaafivoire.ci
+ics-plus.ci
+joria.ci
+monapp.ci
+sygui.ci

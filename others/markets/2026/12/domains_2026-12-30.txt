@@ -1,0 +1,3 @@
+headwind.markets
+ufabet1.markets
+wpm.markets
