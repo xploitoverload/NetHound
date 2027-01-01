@@ -1,0 +1,14 @@
+awards.edeka
+digitalelernmedien.edeka
+integrando.edeka
+medieninhalte.edeka
+megaazubi.edeka
+minden-hannover.edeka
+newsletter.edeka
+online.edeka
+onlineseminare.edeka
+produkt-news.edeka
+redirect.edeka
+staging-foodstarter.edeka
+studium.edeka
+wissensportal.edeka

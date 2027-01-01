@@ -1,0 +1,5 @@
+atarim.host
+bugiotv.host
+cadabra.host
+noops.host
+thapcam.host

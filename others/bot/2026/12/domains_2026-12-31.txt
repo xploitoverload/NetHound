@@ -1,0 +1,4 @@
+lookout.bot
+nomistakes.bot
+veryprofessional.bot
+willdo.bot
