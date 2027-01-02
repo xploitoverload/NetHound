@@ -1,0 +1,10 @@
+ataglobal.group
+maem.group
+massivmoebel24.group
+saag.group
+smartgeo.group
+smartpos.group
+tarotstudy.group
+tekokinoav.group
+tradenza.group
+vuigo.group

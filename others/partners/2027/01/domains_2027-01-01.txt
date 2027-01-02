@@ -1,0 +1,3 @@
+btp.partners
+colugo.partners
+salt.partners

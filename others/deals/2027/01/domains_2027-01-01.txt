@@ -1,0 +1,4 @@
+coffee.deals
+najm.deals
+newyork.deals
+vlxx.deals

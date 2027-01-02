@@ -1,0 +1,3 @@
+managed.men
+notifiche-civico.men
+wisegen.men

@@ -1,0 +1,2 @@
+indic.nexus
+vigox.nexus

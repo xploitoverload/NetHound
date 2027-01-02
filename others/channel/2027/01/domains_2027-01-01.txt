@@ -1,0 +1,3 @@
+bubet.channel
+topia.channel
+usagi.channel

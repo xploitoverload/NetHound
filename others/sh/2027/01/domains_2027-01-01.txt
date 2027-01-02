@@ -1,0 +1,5 @@
+bloodbath.sh
+bsod.sh
+bytebru.sh
+rheon.sh
+todoke.sh

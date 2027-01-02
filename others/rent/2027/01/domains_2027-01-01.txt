@@ -1,0 +1,2 @@
+bbali.rent
+newcar.rent

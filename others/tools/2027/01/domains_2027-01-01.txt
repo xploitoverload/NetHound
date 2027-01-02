@@ -1,0 +1,6 @@
+agentium.tools
+await.tools
+equipex.tools
+marco.tools
+omar.tools
+shopfolk.tools
